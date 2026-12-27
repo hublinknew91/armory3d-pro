@@ -62,3 +62,4 @@ Turn on hot-reload for the Armory Player in your first session and leave it on. 
 Armory3d Pro is a product name and trademark of its respective owner. Blender is a trademark of the Blender Foundation. This interview is illustrative and reflects one practitioner's experience, not vendor documentation.
 
 <!-- m:d58210c3b3 -->
+
